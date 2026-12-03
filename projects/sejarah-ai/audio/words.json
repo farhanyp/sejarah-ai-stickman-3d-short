@@ -1,0 +1,1257 @@
+{
+  "fps": 30,
+  "voice": "id-ID-ArdiNeural",
+  "rate": "+26%",
+  "voice_duration_sec": 78.048,
+  "duration_sec": 78.648,
+  "total_frames": 2360,
+  "word_count": 178,
+  "words": [
+    {
+      "word": "Komputer",
+      "start": 0.0996,
+      "end": 0.417,
+      "startFrame": 3,
+      "endFrame": 13
+    },
+    {
+      "word": "saya",
+      "start": 0.4171,
+      "end": 0.6055,
+      "startFrame": 13,
+      "endFrame": 18
+    },
+    {
+      "word": "baru",
+      "start": 0.6055,
+      "end": 0.7345,
+      "startFrame": 18,
+      "endFrame": 22
+    },
+    {
+      "word": "saja",
+      "start": 0.7345,
+      "end": 0.9726,
+      "startFrame": 22,
+      "endFrame": 29
+    },
+    {
+      "word": "menulis",
+      "start": 0.9726,
+      "end": 1.2008,
+      "startFrame": 29,
+      "endFrame": 36
+    },
+    {
+      "word": "program",
+      "start": 1.2008,
+      "end": 1.6373,
+      "startFrame": 36,
+      "endFrame": 49
+    },
+    {
+      "word": "memperbaiki",
+      "start": 1.8555,
+      "end": 2.2821,
+      "startFrame": 56,
+      "endFrame": 68
+    },
+    {
+      "word": "erornya",
+      "start": 2.2821,
+      "end": 2.5301,
+      "startFrame": 68,
+      "endFrame": 76
+    },
+    {
+      "word": "sendiri",
+      "start": 2.5302,
+      "end": 3.0064,
+      "startFrame": 76,
+      "endFrame": 90
+    },
+    {
+      "word": "dan",
+      "start": 3.2246,
+      "end": 3.3833,
+      "startFrame": 97,
+      "endFrame": 101
+    },
+    {
+      "word": "menyelesaikannya",
+      "start": 3.3833,
+      "end": 3.929,
+      "startFrame": 101,
+      "endFrame": 118
+    },
+    {
+      "word": "tanpa",
+      "start": 3.929,
+      "end": 4.1472,
+      "startFrame": 118,
+      "endFrame": 124
+    },
+    {
+      "word": "disentuh",
+      "start": 4.1472,
+      "end": 4.6234,
+      "startFrame": 124,
+      "endFrame": 139
+    },
+    {
+      "word": "Gimana",
+      "start": 5.2855,
+      "end": 5.603,
+      "startFrame": 159,
+      "endFrame": 168
+    },
+    {
+      "word": "mesin",
+      "start": 5.603,
+      "end": 5.8311,
+      "startFrame": 168,
+      "endFrame": 175
+    },
+    {
+      "word": "bisa",
+      "start": 5.8312,
+      "end": 5.9998,
+      "startFrame": 175,
+      "endFrame": 180
+    },
+    {
+      "word": "se-otonom",
+      "start": 5.9998,
+      "end": 6.3272,
+      "startFrame": 180,
+      "endFrame": 190
+    },
+    {
+      "word": "ini",
+      "start": 6.3272,
+      "end": 6.6744,
+      "startFrame": 190,
+      "endFrame": 200
+    },
+    {
+      "word": "Putar",
+      "start": 7.3365,
+      "end": 7.5944,
+      "startFrame": 220,
+      "endFrame": 228
+    },
+    {
+      "word": "Chronor-Dial",
+      "start": 7.5945,
+      "end": 8.2393,
+      "startFrame": 228,
+      "endFrame": 247
+    },
+    {
+      "word": "kita",
+      "start": 8.4377,
+      "end": 8.6262,
+      "startFrame": 253,
+      "endFrame": 259
+    },
+    {
+      "word": "lompat",
+      "start": 8.6262,
+      "end": 8.8445,
+      "startFrame": 259,
+      "endFrame": 265
+    },
+    {
+      "word": "ke",
+      "start": 8.8445,
+      "end": 8.8841,
+      "startFrame": 265,
+      "endFrame": 267
+    },
+    {
+      "word": "awalnya",
+      "start": 8.8841,
+      "end": 9.3901,
+      "startFrame": 267,
+      "endFrame": 282
+    },
+    {
+      "word": "Tahun",
+      "start": 10.0595,
+      "end": 10.258,
+      "startFrame": 302,
+      "endFrame": 308
+    },
+    {
+      "word": "1950-an",
+      "start": 10.258,
+      "end": 11.4881,
+      "startFrame": 308,
+      "endFrame": 345
+    },
+    {
+      "word": "Alan",
+      "start": 11.7262,
+      "end": 11.9246,
+      "startFrame": 352,
+      "endFrame": 358
+    },
+    {
+      "word": "Turing",
+      "start": 11.9246,
+      "end": 12.1032,
+      "startFrame": 358,
+      "endFrame": 363
+    },
+    {
+      "word": "bertanya",
+      "start": 12.1032,
+      "end": 12.619,
+      "startFrame": 363,
+      "endFrame": 379
+    },
+    {
+      "word": "bisakah",
+      "start": 12.8274,
+      "end": 13.1845,
+      "startFrame": 385,
+      "endFrame": 396
+    },
+    {
+      "word": "mesin",
+      "start": 13.1845,
+      "end": 13.3532,
+      "startFrame": 396,
+      "endFrame": 401
+    },
+    {
+      "word": "berpikir",
+      "start": 13.3532,
+      "end": 13.8393,
+      "startFrame": 401,
+      "endFrame": 415
+    },
+    {
+      "word": "Di",
+      "start": 14.5139,
+      "end": 14.623,
+      "startFrame": 435,
+      "endFrame": 439
+    },
+    {
+      "word": "Konferensi",
+      "start": 14.623,
+      "end": 15.0297,
+      "startFrame": 439,
+      "endFrame": 451
+    },
+    {
+      "word": "Dartmouth",
+      "start": 15.0297,
+      "end": 15.3968,
+      "startFrame": 451,
+      "endFrame": 462
+    },
+    {
+      "word": "1956",
+      "start": 15.3968,
+      "end": 16.6667,
+      "startFrame": 462,
+      "endFrame": 500
+    },
+    {
+      "word": "istilah",
+      "start": 16.9147,
+      "end": 17.252,
+      "startFrame": 507,
+      "endFrame": 518
+    },
+    {
+      "word": "Artificial",
+      "start": 17.252,
+      "end": 17.6687,
+      "startFrame": 518,
+      "endFrame": 530
+    },
+    {
+      "word": "Intelligence",
+      "start": 17.6687,
+      "end": 18.0853,
+      "startFrame": 530,
+      "endFrame": 543
+    },
+    {
+      "word": "lahir",
+      "start": 18.0853,
+      "end": 18.5119,
+      "startFrame": 543,
+      "endFrame": 555
+    },
+    {
+      "word": "Ilmuwan",
+      "start": 19.1818,
+      "end": 19.519,
+      "startFrame": 575,
+      "endFrame": 586
+    },
+    {
+      "word": "pede",
+      "start": 19.519,
+      "end": 19.7175,
+      "startFrame": 586,
+      "endFrame": 592
+    },
+    {
+      "word": "banget",
+      "start": 19.7175,
+      "end": 19.9754,
+      "startFrame": 592,
+      "endFrame": 599
+    },
+    {
+      "word": "tinggal",
+      "start": 19.9754,
+      "end": 20.1837,
+      "startFrame": 599,
+      "endFrame": 606
+    },
+    {
+      "word": "masukkan",
+      "start": 20.1837,
+      "end": 20.5111,
+      "startFrame": 606,
+      "endFrame": 615
+    },
+    {
+      "word": "aturan",
+      "start": 20.5111,
+      "end": 20.769,
+      "startFrame": 615,
+      "endFrame": 623
+    },
+    {
+      "word": "logika",
+      "start": 20.769,
+      "end": 21.2452,
+      "startFrame": 623,
+      "endFrame": 637
+    },
+    {
+      "word": "Tapi",
+      "start": 21.9151,
+      "end": 22.5004,
+      "startFrame": 657,
+      "endFrame": 675
+    },
+    {
+      "word": "Brrr",
+      "start": 23.1625,
+      "end": 23.8272,
+      "startFrame": 695,
+      "endFrame": 715
+    },
+    {
+      "word": "dingin",
+      "start": 23.9859,
+      "end": 24.4621,
+      "startFrame": 720,
+      "endFrame": 734
+    },
+    {
+      "word": "Ini",
+      "start": 25.1294,
+      "end": 25.4667,
+      "startFrame": 754,
+      "endFrame": 764
+    },
+    {
+      "word": "AI",
+      "start": 25.4667,
+      "end": 25.7345,
+      "startFrame": 764,
+      "endFrame": 772
+    },
+    {
+      "word": "Winter",
+      "start": 25.7345,
+      "end": 26.171,
+      "startFrame": 772,
+      "endFrame": 785
+    },
+    {
+      "word": "Dunia",
+      "start": 26.8357,
+      "end": 27.1631,
+      "startFrame": 805,
+      "endFrame": 815
+    },
+    {
+      "word": "nyata",
+      "start": 27.1631,
+      "end": 27.3516,
+      "startFrame": 815,
+      "endFrame": 821
+    },
+    {
+      "word": "terlalu",
+      "start": 27.3516,
+      "end": 27.6195,
+      "startFrame": 821,
+      "endFrame": 829
+    },
+    {
+      "word": "rumit",
+      "start": 27.6195,
+      "end": 27.8377,
+      "startFrame": 829,
+      "endFrame": 835
+    },
+    {
+      "word": "buat",
+      "start": 27.8377,
+      "end": 27.9964,
+      "startFrame": 835,
+      "endFrame": 840
+    },
+    {
+      "word": "aturan",
+      "start": 27.9964,
+      "end": 28.2246,
+      "startFrame": 840,
+      "endFrame": 847
+    },
+    {
+      "word": "manual",
+      "start": 28.2246,
+      "end": 28.671,
+      "startFrame": 847,
+      "endFrame": 860
+    },
+    {
+      "word": "jika",
+      "start": 28.8595,
+      "end": 29.0877,
+      "startFrame": 866,
+      "endFrame": 873
+    },
+    {
+      "word": "ini",
+      "start": 29.0877,
+      "end": 29.4647,
+      "startFrame": 873,
+      "endFrame": 884
+    },
+    {
+      "word": "maka",
+      "start": 29.6532,
+      "end": 29.8516,
+      "startFrame": 890,
+      "endFrame": 896
+    },
+    {
+      "word": "itu",
+      "start": 29.8516,
+      "end": 30.2087,
+      "startFrame": 896,
+      "endFrame": 906
+    },
+    {
+      "word": "Dana",
+      "start": 31.1163,
+      "end": 31.3643,
+      "startFrame": 933,
+      "endFrame": 941
+    },
+    {
+      "word": "dipotong",
+      "start": 31.3643,
+      "end": 31.8504,
+      "startFrame": 941,
+      "endFrame": 956
+    },
+    {
+      "word": "riset",
+      "start": 32.0687,
+      "end": 32.3464,
+      "startFrame": 962,
+      "endFrame": 970
+    },
+    {
+      "word": "pun",
+      "start": 32.3464,
+      "end": 32.4754,
+      "startFrame": 970,
+      "endFrame": 974
+    },
+    {
+      "word": "membeku",
+      "start": 32.4754,
+      "end": 32.9417,
+      "startFrame": 974,
+      "endFrame": 988
+    },
+    {
+      "word": "Untungnya",
+      "start": 33.6115,
+      "end": 34.0183,
+      "startFrame": 1008,
+      "endFrame": 1021
+    },
+    {
+      "word": "AI",
+      "start": 34.0183,
+      "end": 34.1869,
+      "startFrame": 1021,
+      "endFrame": 1026
+    },
+    {
+      "word": "gak",
+      "start": 34.1869,
+      "end": 34.296,
+      "startFrame": 1026,
+      "endFrame": 1029
+    },
+    {
+      "word": "mati",
+      "start": 34.296,
+      "end": 34.683,
+      "startFrame": 1029,
+      "endFrame": 1040
+    },
+    {
+      "word": "Era",
+      "start": 35.3425,
+      "end": 35.531,
+      "startFrame": 1060,
+      "endFrame": 1066
+    },
+    {
+      "word": "90-an",
+      "start": 35.531,
+      "end": 36.2552,
+      "startFrame": 1066,
+      "endFrame": 1088
+    },
+    {
+      "word": "mesin",
+      "start": 36.4734,
+      "end": 36.7115,
+      "startFrame": 1094,
+      "endFrame": 1101
+    },
+    {
+      "word": "belajar",
+      "start": 36.7115,
+      "end": 36.9794,
+      "startFrame": 1101,
+      "endFrame": 1109
+    },
+    {
+      "word": "sendiri",
+      "start": 36.9794,
+      "end": 37.2869,
+      "startFrame": 1109,
+      "endFrame": 1119
+    },
+    {
+      "word": "dari",
+      "start": 37.2869,
+      "end": 37.4456,
+      "startFrame": 1119,
+      "endFrame": 1123
+    },
+    {
+      "word": "data",
+      "start": 37.4456,
+      "end": 37.8524,
+      "startFrame": 1123,
+      "endFrame": 1136
+    },
+    {
+      "word": "Boom",
+      "start": 38.5222,
+      "end": 39.0182,
+      "startFrame": 1156,
+      "endFrame": 1171
+    },
+    {
+      "word": "Deep",
+      "start": 39.6778,
+      "end": 39.896,
+      "startFrame": 1190,
+      "endFrame": 1197
+    },
+    {
+      "word": "Blue",
+      "start": 39.896,
+      "end": 40.0845,
+      "startFrame": 1197,
+      "endFrame": 1203
+    },
+    {
+      "word": "kalahkan",
+      "start": 40.0845,
+      "end": 40.402,
+      "startFrame": 1203,
+      "endFrame": 1212
+    },
+    {
+      "word": "Kasparov",
+      "start": 40.402,
+      "end": 40.7889,
+      "startFrame": 1212,
+      "endFrame": 1224
+    },
+    {
+      "word": "tahun",
+      "start": 40.7889,
+      "end": 41.0369,
+      "startFrame": 1224,
+      "endFrame": 1231
+    },
+    {
+      "word": "1997",
+      "start": 41.0369,
+      "end": 42.4655,
+      "startFrame": 1231,
+      "endFrame": 1274
+    },
+    {
+      "word": "Lalu",
+      "start": 43.1349,
+      "end": 43.3333,
+      "startFrame": 1294,
+      "endFrame": 1300
+    },
+    {
+      "word": "Deep",
+      "start": 43.3333,
+      "end": 43.4722,
+      "startFrame": 1300,
+      "endFrame": 1304
+    },
+    {
+      "word": "Learning",
+      "start": 43.4722,
+      "end": 43.75,
+      "startFrame": 1304,
+      "endFrame": 1312
+    },
+    {
+      "word": "bangkit",
+      "start": 43.75,
+      "end": 44.1964,
+      "startFrame": 1312,
+      "endFrame": 1326
+    },
+    {
+      "word": "sampai",
+      "start": 44.3948,
+      "end": 44.6627,
+      "startFrame": 1332,
+      "endFrame": 1340
+    },
+    {
+      "word": "AlphaGo",
+      "start": 44.6627,
+      "end": 45.0297,
+      "startFrame": 1340,
+      "endFrame": 1351
+    },
+    {
+      "word": "menang",
+      "start": 45.0297,
+      "end": 45.2381,
+      "startFrame": 1351,
+      "endFrame": 1357
+    },
+    {
+      "word": "Go",
+      "start": 45.2381,
+      "end": 45.4067,
+      "startFrame": 1357,
+      "endFrame": 1362
+    },
+    {
+      "word": "pakai",
+      "start": 45.4068,
+      "end": 45.6052,
+      "startFrame": 1362,
+      "endFrame": 1368
+    },
+    {
+      "word": "intuisi",
+      "start": 45.6052,
+      "end": 46.131,
+      "startFrame": 1368,
+      "endFrame": 1384
+    },
+    {
+      "word": "Tahun",
+      "start": 46.8055,
+      "end": 47.004,
+      "startFrame": 1404,
+      "endFrame": 1410
+    },
+    {
+      "word": "2017",
+      "start": 47.004,
+      "end": 47.7678,
+      "startFrame": 1410,
+      "endFrame": 1433
+    },
+    {
+      "word": "arsitektur",
+      "start": 47.9563,
+      "end": 48.4127,
+      "startFrame": 1439,
+      "endFrame": 1452
+    },
+    {
+      "word": "Transformer",
+      "start": 48.4127,
+      "end": 48.8095,
+      "startFrame": 1452,
+      "endFrame": 1464
+    },
+    {
+      "word": "lahir",
+      "start": 48.8095,
+      "end": 49.2163,
+      "startFrame": 1464,
+      "endFrame": 1476
+    },
+    {
+      "word": "huruf",
+      "start": 49.4047,
+      "end": 49.6527,
+      "startFrame": 1482,
+      "endFrame": 1490
+    },
+    {
+      "word": "T",
+      "start": 49.6528,
+      "end": 49.8214,
+      "startFrame": 1490,
+      "endFrame": 1495
+    },
+    {
+      "word": "di",
+      "start": 49.8214,
+      "end": 49.9107,
+      "startFrame": 1495,
+      "endFrame": 1497
+    },
+    {
+      "word": "GPT",
+      "start": 49.9107,
+      "end": 50.4067,
+      "startFrame": 1497,
+      "endFrame": 1512
+    },
+    {
+      "word": "bikin",
+      "start": 50.6151,
+      "end": 50.8631,
+      "startFrame": 1518,
+      "endFrame": 1526
+    },
+    {
+      "word": "AI",
+      "start": 50.8631,
+      "end": 50.992,
+      "startFrame": 1526,
+      "endFrame": 1530
+    },
+    {
+      "word": "paham",
+      "start": 50.9921,
+      "end": 51.1905,
+      "startFrame": 1530,
+      "endFrame": 1536
+    },
+    {
+      "word": "konteks",
+      "start": 51.1905,
+      "end": 51.5575,
+      "startFrame": 1536,
+      "endFrame": 1547
+    },
+    {
+      "word": "dan",
+      "start": 51.5575,
+      "end": 51.6964,
+      "startFrame": 1547,
+      "endFrame": 1551
+    },
+    {
+      "word": "berkarya",
+      "start": 51.6964,
+      "end": 52.1825,
+      "startFrame": 1551,
+      "endFrame": 1565
+    },
+    {
+      "word": "Tapi",
+      "start": 52.8524,
+      "end": 53.1103,
+      "startFrame": 1586,
+      "endFrame": 1593
+    },
+    {
+      "word": "ada",
+      "start": 53.1103,
+      "end": 53.2492,
+      "startFrame": 1593,
+      "endFrame": 1597
+    },
+    {
+      "word": "satu",
+      "start": 53.2492,
+      "end": 53.4179,
+      "startFrame": 1597,
+      "endFrame": 1603
+    },
+    {
+      "word": "masalah",
+      "start": 53.4179,
+      "end": 53.9238,
+      "startFrame": 1603,
+      "endFrame": 1618
+    },
+    {
+      "word": "Lihat",
+      "start": 54.5885,
+      "end": 54.8464,
+      "startFrame": 1638,
+      "endFrame": 1645
+    },
+    {
+      "word": "di",
+      "start": 54.8464,
+      "end": 54.9159,
+      "startFrame": 1645,
+      "endFrame": 1647
+    },
+    {
+      "word": "sini",
+      "start": 54.9159,
+      "end": 55.3226,
+      "startFrame": 1647,
+      "endFrame": 1660
+    },
+    {
+      "word": "AI",
+      "start": 55.5508,
+      "end": 55.7492,
+      "startFrame": 1667,
+      "endFrame": 1672
+    },
+    {
+      "word": "generatif",
+      "start": 55.7492,
+      "end": 56.1063,
+      "startFrame": 1672,
+      "endFrame": 1683
+    },
+    {
+      "word": "awalnya",
+      "start": 56.1064,
+      "end": 56.4437,
+      "startFrame": 1683,
+      "endFrame": 1693
+    },
+    {
+      "word": "seperti",
+      "start": 56.4437,
+      "end": 56.7016,
+      "startFrame": 1693,
+      "endFrame": 1701
+    },
+    {
+      "word": "otak",
+      "start": 56.7016,
+      "end": 56.9695,
+      "startFrame": 1701,
+      "endFrame": 1709
+    },
+    {
+      "word": "di",
+      "start": 56.9695,
+      "end": 57.0389,
+      "startFrame": 1709,
+      "endFrame": 1711
+    },
+    {
+      "word": "dalam",
+      "start": 57.0389,
+      "end": 57.2373,
+      "startFrame": 1711,
+      "endFrame": 1717
+    },
+    {
+      "word": "kotak",
+      "start": 57.2373,
+      "end": 57.4258,
+      "startFrame": 1717,
+      "endFrame": 1723
+    },
+    {
+      "word": "kaca",
+      "start": 57.4258,
+      "end": 57.8127,
+      "startFrame": 1723,
+      "endFrame": 1734
+    },
+    {
+      "word": "Dia",
+      "start": 58.4774,
+      "end": 58.656,
+      "startFrame": 1754,
+      "endFrame": 1760
+    },
+    {
+      "word": "pintar",
+      "start": 58.656,
+      "end": 59.1123,
+      "startFrame": 1760,
+      "endFrame": 1773
+    },
+    {
+      "word": "tapi",
+      "start": 59.3206,
+      "end": 59.5091,
+      "startFrame": 1780,
+      "endFrame": 1785
+    },
+    {
+      "word": "gak",
+      "start": 59.5091,
+      "end": 59.5984,
+      "startFrame": 1785,
+      "endFrame": 1788
+    },
+    {
+      "word": "bisa",
+      "start": 59.5984,
+      "end": 59.7472,
+      "startFrame": 1788,
+      "endFrame": 1792
+    },
+    {
+      "word": "buka",
+      "start": 59.7472,
+      "end": 59.906,
+      "startFrame": 1792,
+      "endFrame": 1797
+    },
+    {
+      "word": "file",
+      "start": 59.906,
+      "end": 60.1143,
+      "startFrame": 1797,
+      "endFrame": 1803
+    },
+    {
+      "word": "atau",
+      "start": 60.1143,
+      "end": 60.2631,
+      "startFrame": 1803,
+      "endFrame": 1808
+    },
+    {
+      "word": "jalanin",
+      "start": 60.2631,
+      "end": 60.5409,
+      "startFrame": 1808,
+      "endFrame": 1816
+    },
+    {
+      "word": "kode",
+      "start": 60.5409,
+      "end": 60.898,
+      "startFrame": 1816,
+      "endFrame": 1827
+    },
+    {
+      "word": "Sampai",
+      "start": 61.5627,
+      "end": 61.8802,
+      "startFrame": 1847,
+      "endFrame": 1856
+    },
+    {
+      "word": "kita",
+      "start": 61.8802,
+      "end": 62.0488,
+      "startFrame": 1856,
+      "endFrame": 1861
+    },
+    {
+      "word": "pasang",
+      "start": 62.0488,
+      "end": 62.277,
+      "startFrame": 1861,
+      "endFrame": 1868
+    },
+    {
+      "word": "AI",
+      "start": 62.277,
+      "end": 62.406,
+      "startFrame": 1868,
+      "endFrame": 1872
+    },
+    {
+      "word": "Harness",
+      "start": 62.406,
+      "end": 62.8623,
+      "startFrame": 1872,
+      "endFrame": 1886
+    },
+    {
+      "word": "baju",
+      "start": 63.0607,
+      "end": 63.3087,
+      "startFrame": 1892,
+      "endFrame": 1899
+    },
+    {
+      "word": "zirah",
+      "start": 63.3088,
+      "end": 63.5072,
+      "startFrame": 1899,
+      "endFrame": 1905
+    },
+    {
+      "word": "pelengkapnya",
+      "start": 63.5072,
+      "end": 64.0528,
+      "startFrame": 1905,
+      "endFrame": 1922
+    },
+    {
+      "word": "Zirah",
+      "start": 64.7175,
+      "end": 64.9655,
+      "startFrame": 1942,
+      "endFrame": 1949
+    },
+    {
+      "word": "ini",
+      "start": 64.9655,
+      "end": 65.154,
+      "startFrame": 1949,
+      "endFrame": 1955
+    },
+    {
+      "word": "memberi",
+      "start": 65.154,
+      "end": 65.3325,
+      "startFrame": 1955,
+      "endFrame": 1960
+    },
+    {
+      "word": "tangan",
+      "start": 65.3325,
+      "end": 65.531,
+      "startFrame": 1960,
+      "endFrame": 1966
+    },
+    {
+      "word": "terminal",
+      "start": 65.531,
+      "end": 66.0072,
+      "startFrame": 1966,
+      "endFrame": 1980
+    },
+    {
+      "word": "mata",
+      "start": 66.2155,
+      "end": 66.4139,
+      "startFrame": 1986,
+      "endFrame": 1992
+    },
+    {
+      "word": "browser",
+      "start": 66.4139,
+      "end": 66.8901,
+      "startFrame": 1992,
+      "endFrame": 2007
+    },
+    {
+      "word": "dan",
+      "start": 67.1183,
+      "end": 67.267,
+      "startFrame": 2014,
+      "endFrame": 2018
+    },
+    {
+      "word": "memori",
+      "start": 67.2671,
+      "end": 67.5151,
+      "startFrame": 2018,
+      "endFrame": 2025
+    },
+    {
+      "word": "untuk",
+      "start": 67.5151,
+      "end": 67.6738,
+      "startFrame": 2025,
+      "endFrame": 2030
+    },
+    {
+      "word": "memperbaiki",
+      "start": 67.6738,
+      "end": 68.0607,
+      "startFrame": 2030,
+      "endFrame": 2042
+    },
+    {
+      "word": "eror",
+      "start": 68.0607,
+      "end": 68.2195,
+      "startFrame": 2042,
+      "endFrame": 2047
+    },
+    {
+      "word": "sendiri",
+      "start": 68.2195,
+      "end": 68.646,
+      "startFrame": 2047,
+      "endFrame": 2059
+    },
+    {
+      "word": "Fiuh",
+      "start": 69.3133,
+      "end": 69.7696,
+      "startFrame": 2079,
+      "endFrame": 2093
+    },
+    {
+      "word": "kembali",
+      "start": 69.9581,
+      "end": 70.226,
+      "startFrame": 2099,
+      "endFrame": 2107
+    },
+    {
+      "word": "ke",
+      "start": 70.226,
+      "end": 70.2855,
+      "startFrame": 2107,
+      "endFrame": 2109
+    },
+    {
+      "word": "masa",
+      "start": 70.2855,
+      "end": 70.4542,
+      "startFrame": 2109,
+      "endFrame": 2114
+    },
+    {
+      "word": "kini",
+      "start": 70.4542,
+      "end": 70.8014,
+      "startFrame": 2114,
+      "endFrame": 2124
+    },
+    {
+      "word": "Monitor",
+      "start": 71.4635,
+      "end": 71.771,
+      "startFrame": 2144,
+      "endFrame": 2153
+    },
+    {
+      "word": "tertulis",
+      "start": 71.771,
+      "end": 72.3067,
+      "startFrame": 2153,
+      "endFrame": 2169
+    },
+    {
+      "word": "Tugas",
+      "start": 72.4853,
+      "end": 72.7432,
+      "startFrame": 2175,
+      "endFrame": 2182
+    },
+    {
+      "word": "Selesai",
+      "start": 72.7433,
+      "end": 73.2294,
+      "startFrame": 2182,
+      "endFrame": 2197
+    },
+    {
+      "word": "Manusia",
+      "start": 73.8988,
+      "end": 74.2361,
+      "startFrame": 2217,
+      "endFrame": 2227
+    },
+    {
+      "word": "kini",
+      "start": 74.2361,
+      "end": 74.4445,
+      "startFrame": 2227,
+      "endFrame": 2233
+    },
+    {
+      "word": "jadi",
+      "start": 74.4445,
+      "end": 74.6131,
+      "startFrame": 2233,
+      "endFrame": 2238
+    },
+    {
+      "word": "arsiteknya",
+      "start": 74.6131,
+      "end": 75.2381,
+      "startFrame": 2238,
+      "endFrame": 2257
+    },
+    {
+      "word": "kita",
+      "start": 75.4564,
+      "end": 75.6448,
+      "startFrame": 2264,
+      "endFrame": 2269
+    },
+    {
+      "word": "tentukan",
+      "start": 75.6448,
+      "end": 75.9226,
+      "startFrame": 2269,
+      "endFrame": 2278
+    },
+    {
+      "word": "tujuan",
+      "start": 75.9226,
+      "end": 76.379,
+      "startFrame": 2278,
+      "endFrame": 2291
+    },
+    {
+      "word": "agen",
+      "start": 76.5476,
+      "end": 76.7758,
+      "startFrame": 2296,
+      "endFrame": 2303
+    },
+    {
+      "word": "yang",
+      "start": 76.7758,
+      "end": 76.8849,
+      "startFrame": 2303,
+      "endFrame": 2307
+    },
+    {
+      "word": "jalankan",
+      "start": 76.8849,
+      "end": 77.3909,
+      "startFrame": 2307,
+      "endFrame": 2322
+    }
+  ]
+}

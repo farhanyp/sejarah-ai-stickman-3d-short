@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <title>Penjelajah Waktu Sejarah AI — Stickman 3D Short</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      width: 100vw;
+      height: 100vh;
+      overflow: hidden;
+      background: #141838;
+      position: relative;
+      font-family: "DejaVu Sans", "Liberation Sans", Arial, sans-serif;
+    }
+    canvas#gl {
+      width: 100vw;
+      height: 100vh;
+      display: block;
+    }
+    /* @RicksClips3000 lower-third bold white caption with heavy dark outline (never covers faces) */
+    #caption {
+      position: absolute;
+      left: 50%;
+      top: 78%;
+      transform: translate(-50%, -50%);
+      max-width: 88vw;
+      text-align: center;
+      color: #ffffff;
+      font-size: 6.4vw;
+      font-weight: 900;
+      letter-spacing: -0.02em;
+      line-height: 1.05;
+      text-shadow:
+        -4px -4px 0 #120c18,
+         4px -4px 0 #120c18,
+        -4px  4px 0 #120c18,
+         4px  4px 0 #120c18,
+         0px  6px 0 #120c18,
+         0px -4px 0 #120c18,
+        -4px  0px 0 #120c18,
+         4px  0px 0 #120c18;
+      pointer-events: none;
+      white-space: nowrap;
+      z-index: 10;
+    }
+    #flash {
+      position: absolute;
+      inset: 0;
+      background: #ffffff;
+      opacity: 0;
+      pointer-events: none;
+      z-index: 20;
+    }
+    #fade {
+      position: absolute;
+      inset: 0;
+      background: #121530;
+      opacity: 0;
+      pointer-events: none;
+      z-index: 15;
+    }
+  </style>
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "/node_modules/three/build/three.module.js",
+        "postprocessing": "/node_modules/postprocessing/build/index.js"
+      }
+    }
+  </script>
+</head>
+<body>
+  <canvas id="gl"></canvas>
+  <div id="caption"></div>
+  <div id="fade"></div>
+  <div id="flash"></div>
+  <script type="module" src="/scene/main.js"></script>
+</body>
+</html>
